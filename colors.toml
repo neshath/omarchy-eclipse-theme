@@ -1,0 +1,37 @@
+# Eclipse: Violet glow on pure black
+# For Omarchy 4.6. Built from a palette by jaimin (@jaimintf): #B79AD9 #FC762A #7300FE #2E015E #0A0A0A
+
+mode = "dark"
+
+accent = "#8457ff"
+selection = "#1f163e"
+muted = "#665a72"
+
+background = "#0a0a0a"
+dark_background = "#060606"
+darker_background = "#030303"
+lighter_background = "#18161a"
+
+foreground = "#b79ad9"
+dark_foreground = "#847298"
+light_foreground = "#c9b3e3"
+bright_foreground = "#dacced"
+
+red = "#e7917c"
+yellow = "#d69f58"
+orange = "#fc762a"
+green = "#a7b45f"
+cyan = "#4fbade"
+blue = "#8457ff"
+magenta = "#d092cf"
+brown = "#a67c5b"
+
+bright_red = "#fea893"
+bright_yellow = "#edb56e"
+bright_green = "#bdca75"
+bright_cyan = "#68d1f5"
+bright_blue = "#967bfe"
+bright_magenta = "#e7a8e6"
+
+# The palette's own color for window borders; the accent above is tuned to stay readable as text
+hyprland_active_border = "#7300fe"
